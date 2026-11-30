@@ -1,1 +1,2 @@
-v2.0
+v2.0 (OTA更新成功!)
+/alex223ku/amb82-ota/9a85dfd2117d09cf352076cd2735ec85021d2030/ota.bin
