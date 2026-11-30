@@ -1,2 +1,2 @@
 v2.2 (GitHub自動OTA版)
-/alex223ku/amb82-ota/9a85dfd2117d09cf352076cd2735ec85021d2030/ota.bin
+/alex223ku/amb82-ota/cc61c6fc3f33837d318a62dd461811e14715ed4b/ota.bin
