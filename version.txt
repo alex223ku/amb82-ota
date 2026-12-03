@@ -1,2 +1,2 @@
-v20261203_203633
-/alex223ku/amb82-ota/2f44880d7eab9f4dc3b40cfc251ad01c60b6fdd3/ota.bin
+v20261203_203634
+/alex223ku/amb82-ota/9b7d097e738a125baac2a6e41dffbfe8b8652ab0/ota.bin
